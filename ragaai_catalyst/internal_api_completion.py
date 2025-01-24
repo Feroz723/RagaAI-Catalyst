@@ -5,6 +5,8 @@ import logging
 import traceback
 import pandas as pd
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 def api_completion(messages, model_config, kwargs):
